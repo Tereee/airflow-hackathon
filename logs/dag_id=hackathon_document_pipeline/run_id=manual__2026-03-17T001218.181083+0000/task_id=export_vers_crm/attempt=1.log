@@ -1,0 +1,15 @@
+[2026-03-17T00:12:25.065+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: hackathon_document_pipeline.export_vers_crm manual__2026-03-17T00:12:18.181083+00:00 [queued]>
+[2026-03-17T00:12:25.071+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: hackathon_document_pipeline.export_vers_crm manual__2026-03-17T00:12:18.181083+00:00 [queued]>
+[2026-03-17T00:12:25.072+0000] {taskinstance.py:2170} INFO - Starting attempt 1 of 1
+[2026-03-17T00:12:25.082+0000] {taskinstance.py:2191} INFO - Executing <Task(PythonOperator): export_vers_crm> on 2026-03-17 00:12:18.181083+00:00
+[2026-03-17T00:12:25.086+0000] {standard_task_runner.py:60} INFO - Started process 142 to run task
+[2026-03-17T00:12:25.088+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', 'hackathon_document_pipeline', 'export_vers_crm', 'manual__2026-03-17T00:12:18.181083+00:00', '--job-id', '9', '--raw', '--subdir', 'DAGS_FOLDER/main_pipeline.py', '--cfg-path', '/tmp/tmpuew3tskx']
+[2026-03-17T00:12:25.089+0000] {standard_task_runner.py:88} INFO - Job 9: Subtask export_vers_crm
+[2026-03-17T00:12:25.122+0000] {task_command.py:423} INFO - Running <TaskInstance: hackathon_document_pipeline.export_vers_crm manual__2026-03-17T00:12:18.181083+00:00 [running]> on host 71d81ad35175
+[2026-03-17T00:12:25.171+0000] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='hackathon_document_pipeline' AIRFLOW_CTX_TASK_ID='export_vers_crm' AIRFLOW_CTX_EXECUTION_DATE='2026-03-17T00:12:18.181083+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-03-17T00:12:18.181083+00:00'
+[2026-03-17T00:12:25.180+0000] {logging_mixin.py:188} INFO - Envoi des données vers le Front de Soudaiss : {'status': 'valide', 'data': {'siret': '123456789', 'montant_ttc': 150.5, 'type': 'facture'}}
+[2026-03-17T00:12:25.180+0000] {logging_mixin.py:188} INFO - Données envoyées avec succès !
+[2026-03-17T00:12:25.181+0000] {python.py:201} INFO - Done. Returned value was: None
+[2026-03-17T00:12:25.188+0000] {taskinstance.py:1138} INFO - Marking task as SUCCESS. dag_id=hackathon_document_pipeline, task_id=export_vers_crm, execution_date=20260317T001218, start_date=20260317T001225, end_date=20260317T001225
+[2026-03-17T00:12:25.220+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 0
+[2026-03-17T00:12:25.230+0000] {taskinstance.py:3280} INFO - 0 downstream tasks scheduled from follow-on schedule check
